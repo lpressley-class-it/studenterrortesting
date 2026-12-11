@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Your Name</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="index.html">Work</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap about-grid">
+    <div class="portrait reveal" role="img" aria-label="Placeholder for your photo">Your photo here</div>
+    <div class="reveal">
+      <h1 style="font-size:clamp(2.2rem,6vw,3.6rem)">About me</h1>
+      <p style="margin-top:1.25rem">Write two or three sentences about who you are and what you do. Mention what kind of work you want to take on next.</p>
+      <p>Add a bit about your background, what you care about when you build, and what you do outside of work.</p>
+      <h2 style="margin-top:2rem;font-size:1.5rem">Skills</h2>
+      <ul class="skills">
+        <li>HTML &amp; CSS</li><li>JavaScript</li><li>Responsive design</li><li>Accessibility</li><li>Git</li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">&copy; <span id="year">2026</span> Your Name. All rights reserved.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

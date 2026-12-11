@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Your Name</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="index.html" aria-current="page">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <h1 data-split>I design and build things for the web.</h1>
+      <p class="lede">Hi, I'm Your Name, a developer focused on clear interfaces and fast, accessible sites. Here are a few things I've made.</p>
+      <div class="cta-row">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="contact.html">Get in touch</a>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Project one</h3>
+          <p>A short description of the problem, what you built, and the result.</p>
+          <span class="tag">HTML, CSS, JavaScript</span>
+        </article>
+        <article class="project reveal">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Project two</h3>
+          <p>A short description of the problem, what you built, and the result.</p>
+          <span class="tag">React, Node</span>
+        </article>
+        <article class="project reveal">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Project three</h3>
+          <p>A short description of the problem, what you built, and the result.</p>
+          <span class="tag">Design, Prototyping</span>
+        </article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">&copy; <span id="year">2026</span> Your Name. All rights reserved.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

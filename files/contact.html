@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Your Name</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="index.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section>
+      <h1 style="font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:1rem">Contact</h1>
+      <p style="color:var(--muted);margin-bottom:2rem">Have a project in mind? Send a message and I'll reply within a few days.</p>
+      <form id="contact-form" novalidate>
+        <label>Name
+          <input type="text" name="name" autocomplete="name" required>
+          <span class="error" aria-live="polite"></span>
+        </label>
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required>
+          <span class="error" aria-live="polite"></span>
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+          <span class="error" aria-live="polite"></span>
+        </label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="status" id="form-status" role="status" hidden></p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">&copy; <span id="year">2026</span> Your Name. All rights reserved.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
